@@ -1,6 +1,6 @@
 Welcome to the jupyterlab_ynh wiki!
 
-To generate configs files, go to the folder `/opt/$app` (jupyterlab for the first instance, jupyterlab__2 for the second...) and run:
+To generate configs files, go to the folder `/opt/$app` (`jupyterlab` for the first instance, `jupyterlab__2` for the second...) and run:
 
 ```
 sudo pipenv run jupyterhub --generate-config
